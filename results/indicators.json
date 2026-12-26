@@ -1,0 +1,120 @@
+{
+ "share": {
+  "auc": 0.898,
+  "auc_inside_view": 0.844,
+  "worst_view": 0.713,
+  "daily_corr": 0.956,
+  "daily_corr_inside_view": 0.908
+ },
+ "score": {
+  "auc": 0.959,
+  "auc_inside_view": 0.941,
+  "worst_view": 0.916,
+  "daily_corr": 0.954,
+  "daily_corr_inside_view": 0.91
+ },
+ "area": {
+  "auc": 0.49,
+  "auc_inside_view": 0.479,
+  "worst_view": 0.379,
+  "daily_corr": -0.066,
+  "daily_corr_inside_view": -0.083
+ },
+ "gated": {
+  "auc": 0.536,
+  "auc_inside_view": 0.529,
+  "worst_view": 0.498,
+  "daily_corr": 0.212,
+  "daily_corr_inside_view": 0.164
+ },
+ "area_when_smoky": {
+  "0.1": 0.0,
+  "0.25": 0.0,
+  "0.5": 0.0,
+  "0.75": 0.0,
+  "0.9": 0.0
+ },
+ "smoky_clips_with_no_area": 0.902,
+ "clean_clips_with_area": 0.115,
+ "area_score_rank_corr_smoky": -0.127,
+ "line": {
+  "0.3": {
+   "mean_error": 10.0,
+   "bias": 8.8,
+   "worst": 62
+  },
+  "0.4": {
+   "mean_error": 7.1,
+   "bias": 4.2,
+   "worst": 60
+  },
+  "0.5": {
+   "mean_error": 5.9,
+   "bias": 0.2,
+   "worst": 53
+  },
+  "0.6": {
+   "mean_error": 6.4,
+   "bias": -3.1,
+   "worst": 51
+  },
+  "0.7": {
+   "mean_error": 8.6,
+   "bias": -7.0,
+   "worst": 57
+  },
+  "mean score": {
+   "mean_error": 8.2,
+   "bias": 3.5,
+   "worst": 43
+  }
+ },
+ "calibration": [
+  {
+   "score": "0.0 to 0.1",
+   "clips": 2869,
+   "mean_score": 0.06,
+   "really_smoke": 0.01
+  },
+  {
+   "score": "0.1 to 0.3",
+   "clips": 2824,
+   "mean_score": 0.17,
+   "really_smoke": 0.08
+  },
+  {
+   "score": "0.3 to 0.5",
+   "clips": 976,
+   "mean_score": 0.39,
+   "really_smoke": 0.29
+  },
+  {
+   "score": "0.5 to 0.7",
+   "clips": 835,
+   "mean_score": 0.6,
+   "really_smoke": 0.61
+  },
+  {
+   "score": "0.7 to 0.9",
+   "clips": 1561,
+   "mean_score": 0.82,
+   "really_smoke": 0.84
+  },
+  {
+   "score": "0.9 to 1.0",
+   "clips": 2601,
+   "mean_score": 0.95,
+   "really_smoke": 0.97
+  }
+ ],
+ "daily_error_points": {
+  "gated": {
+   "error_share_only": 5.51,
+   "error_with_area": 5.57
+  },
+  "area": {
+   "error_share_only": 5.51,
+   "error_with_area": 5.55
+  }
+ }
+}
