@@ -1,0 +1,13 @@
+{
+  "id": "hamzamustafa12/rise-smoke-clips-data",
+  "title": "RISE smoke clips data",
+  "code_file": "get_rise.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
