@@ -1,0 +1,16 @@
+# environment
+.venv/
+node_modules/
+__pycache__/
+
+# data, clips and model weights (see README)
+data/
+outputs/
+kaggle/**/output/
+*.pt
+*.mp4
+*.tar.gz
+
+# build output
+app/web/dist/
+kaggle/*/kernel.py
